@@ -1,0 +1,22 @@
+# Virtual environment & Zips
+.venv/
+.venv.zip
+*.zip
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large Datasets (Raw, Interim & Processed CSVs)
+data/
+*.csv
+
+# Models & large outputs
+models/*.joblib
+models/*.pt
+outputs/*
+!outputs/.gitkeep
+!outputs/model_comparison.png
+!outputs/feature_importance.png
+!outputs/*.pdf
